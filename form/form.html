@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Form</title>
+    <script src="script.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .form-container { background-color: #fff; max-width: 400px; margin: auto; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #333; }
+        label { display: block; margin: 10px 0 5px; }
+        input, textarea { width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; }
+        button { margin-top: 15px; width: 100%; padding: 10px; background-color: #005680; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0073a0; }
+        .error { color: red; margin-top: 5px; }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Appointment Form</h2>
+        <form id="appointmentForm" action="submission.html">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <div id="nameError" class="error"></div>
+
+            <label for="date">Date of Appointment:</label>
+            <input type="date" id="date" name="date" required>
+            <div id="dateError" class="error"></div>
+
+            <label for="contact">Contact Number:</label>
+            <input type="text" id="contact" name="contact" required>
+            <div id="contactError" class="error"></div>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+            <div id="addressError" class="error"></div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>

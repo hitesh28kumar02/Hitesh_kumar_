@@ -1,0 +1,342 @@
+/*    
+Author: Hitesh kumar  
+Date: 30/10/2025  
+File Name: styles.css      
+*/
+/* CSS reset */
+body,
+header,
+nav,
+main,
+footer,
+h1,
+div,
+img,
+ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    background-color: #cfe3fe;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    background-color: #378bec;
+    height: 190px;
+}
+
+header img {
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    padding: 1%;
+    margin-bottom: 1%
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-size: 1.5em;
+    font-family: 'Francois one', sans-serif;
+    border-top: 1px solid #fff;
+}
+
+nav li a {
+    display: block;
+    text-decoration: none;
+    font-family: Verdana, Arial, sans-serif;
+    color: #fff;
+    text-align: center;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+.announcements {
+    background: #e8f6ff;
+    padding: 20px;
+    border-left: 5px solid #0077cc;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #005f99;
+}
+
+
+.mobile {
+    display: block;
+}
+
+.tablet-desktop {
+    display: block;
+}
+
+main {
+    clear: left;
+    overflow: auto;
+    background-color: #feffff;
+    padding: 2%;
+    font-size: 1.15em;
+    font-family: 'Roboto Slab', serif;
+}
+
+#X-Ray,
+#Intraoral_Cameras,
+#Laser_Dentistry,
+#CAD,
+#Printing,
+#Teledentistry {
+    margin: 0 2%;
+    float: left;
+    width: 24%;
+}
+
+.round {
+    border-radius: 8px;
+}
+/* Style all technology boxes */
+.container {
+    background-color: #ffffff;  /* white box */
+    border: 1px solid #ccc;     /* light gray border */
+    border-radius: 10px;        /* rounded corners */
+    padding: 20px;              /* space inside the box */
+    margin: 20px auto;          /* space between boxes */
+    max-width: 600px;           /* limit width */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* subtle shadow */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.container img.round {
+    display: block;
+    margin: 10px auto; /* center the image */
+    border-radius: 10px;
+}
+.container p {
+    text-align: justify;
+    line-height: 1.6;
+}
+.staff-section {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.staff-section h1 {
+    text-align: center;
+    color: #005680;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.staff-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.staff-card {
+    flex: 1 1 1 1px;
+    max-width: 260px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.staff-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.staff-card img {
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #0073b1;
+}
+
+.staff-card h2 {
+    margin: 0;
+    color: #0073b1;
+    font-size: 1.3rem;
+}
+
+.staff-card p {
+    font-size: 0.95rem;
+    margin: 8px 0;
+}
+
+.hours {
+    margin-left: 10%;
+}
+
+.tel-link {
+    background-color: #404040;
+    padding: 2%;
+    margin: 0 auto;
+    width: 80%;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.tel-link a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5em;
+    display: block;
+}
+
+.action {
+    background-color: #28a745;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 30px 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.action:hover {
+    background-color: #1e7e34;
+}
+
+
+/* Media Query for Tablet Viewport  */
+@media screen and (min-width: 630px) {
+
+    /* Tablet Viewport: Show tablet-desktop class, hide mobile class */
+    .tablet-desktop {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+    /* Tablet Viewport: Style rule for header */
+    header {
+        position: static;
+        padding-bottom: 2%;
+    }
+
+    /* Tablet Viewport: Style rules for nav area */
+    nav li {
+        border-top: none;
+        display: inline-block;
+        border-right: 1px solid #fff;
+    }
+
+    nav li:last-child {
+        border-right: none;
+    }
+
+    nav li a {
+        padding: 0.1em 0.75em;
+    }
+       .container {
+        padding: 10px;
+        width: 100%; 
+        margin: auto;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 769px) {
+
+    /* Desktop Viewport: Style rule for header */
+    header {
+        width: 25%;
+        float: left;
+        padding-bottom: 0
+    }
+
+    /* Desktop Viewport: Style rules for nav area */
+    nav {
+        float: right;
+        width: 70%;
+        margin: 4em 1em 0 0;
+    }
+
+    nav ul {
+        text-align: right;
+    }
+
+    nav li {
+        border: none;
+    }
+
+    nav li a {
+        padding: 0.5em 1em
+    }
+
+    main {
+        clear: left;
+    }
+
+    main h2 {
+        font-size: 1.8em;
+    }
+}
+
+#contact {
+    align-content: center;
+    text-decoration: none;
+}
+
+#contact {
+    align-content: center;
+    text-decoration: none;
+}
+
+#contact a {
+    color: #666600;
+    text-decoration: none;
+
+}
+
+footer p {
+    font-size: 0.75em;
+    text-align: center;
+    color: #fff;
+    padding: 0 1em;
+}
+
+footer p a {
+    color: #fff;
+    /* Sets the link colour */
+    text-decoration: none;
+}
